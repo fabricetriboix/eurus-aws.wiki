@@ -56,5 +56,3 @@ No outputs.
 ## `v0.1.0` (2025-11-27)
 
 - :twisted_rightwards_arrows:**[PR #7](https://github.com/fabricetriboix/eurus-aws/pull/7)** - feat(features): Add networking feature
-- trigger pipeline
-- cleanup
