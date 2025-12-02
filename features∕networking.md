@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "features_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=features/networking/v0.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=features/networking/v0.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -53,6 +53,16 @@ No outputs.
 
 # Changelog
 
+## `v0.2.0` (2025-12-02)
+
+- :twisted_rightwards_arrows:**[PR #8](https://github.com/fabricetriboix/eurus-aws/pull/8)** - feat(ci): Add checkov
+- feat(features): Add networking feature
+- add checkov
+- Merge branch 'main' into feat/networking-feature
+- fix
+
 ## `v0.1.0` (2025-11-27)
 
 - :twisted_rightwards_arrows:**[PR #7](https://github.com/fabricetriboix/eurus-aws/pull/7)** - feat(features): Add networking feature
+- trigger pipeline
+- cleanup
