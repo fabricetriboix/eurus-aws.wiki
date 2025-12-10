@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [features/networking](/fabricetriboix/eurus-aws/wiki/features∕networking) | v0.2.0 |
+| [features-networking](/fabricetriboix/eurus-aws/wiki/features‒networking) | v0.3.0 |
 
 ## How to Use
 
