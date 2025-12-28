@@ -1,0 +1,53 @@
+# Usage
+
+To use this module in your Terraform, refer to the below module example:
+
+```hcl
+module "bootstrap_nonprod" {
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-nonprod-v0.1.0"
+
+  # See inputs below for additional required parameters
+}
+```
+
+# Attributes
+
+<!-- BEGIN_TF_DOCS -->
+## Requirements
+
+| Name | Version |
+|------|---------|
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.17.0 |
+
+## Providers
+
+No providers.
+
+## Modules
+
+| Name | Source | Version |
+|------|--------|---------|
+| <a name="module_bootstrap"></a> [bootstrap](#module\_bootstrap) | git::https://github.com/fabricetriboix/eurus-aws.git//modules/bootstrap | feat-bootstrap |
+
+## Resources
+
+No resources.
+
+## Inputs
+
+No inputs.
+
+## Outputs
+
+No outputs.
+
+<!-- END_TF_DOCS -->
+
+# Changelog
+
+## `v0.1.0` (2025-12-28)
+
+- :twisted_rightwards_arrows:**[PR #15](https://github.com/fabricetriboix/eurus-aws/pull/15)** - feat(bootstrap): Fix errors in bootstrap TF module, add bootstrap unit
+- wip
+- add
+- Skip checkov false positives
