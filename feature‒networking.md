@@ -3,8 +3,8 @@
 To use this module in your Terraform, refer to the below module example:
 
 ```hcl
-module "features_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=features-networking-v0.3.1"
+module "feature_networking" {
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -53,25 +53,6 @@ No outputs.
 
 # Changelog
 
-## `v0.3.1` (2025-12-28)
+## `v0.1.0` (2025-12-28)
 
-- :twisted_rightwards_arrows:**[PR #15](https://github.com/fabricetriboix/eurus-aws/pull/15)** - feat(bootstrap): Fix errors in bootstrap TF module, add bootstrap unit
-- Skip checkov false positives
-
-## `v0.3.0` (2025-12-10)
-
-- :twisted_rightwards_arrows:**[PR #11](https://github.com/fabricetriboix/eurus-aws/pull/11)** - fix(ci): Try to release a new version of the networking feature
-
-## `v0.2.0` (2025-12-02)
-
-- :twisted_rightwards_arrows:**[PR #8](https://github.com/fabricetriboix/eurus-aws/pull/8)** - feat(ci): Add checkov
-- feat(features): Add networking feature
-- add checkov
-- Merge branch 'main' into feat/networking-feature
-- fix
-
-## `v0.1.0` (2025-11-27)
-
-- :twisted_rightwards_arrows:**[PR #7](https://github.com/fabricetriboix/eurus-aws/pull/7)** - feat(features): Add networking feature
-- trigger pipeline
-- cleanup
+- :twisted_rightwards_arrows:**[PR #22](https://github.com/fabricetriboix/eurus-aws/pull/22)** - fix(tags): Make TF tags better

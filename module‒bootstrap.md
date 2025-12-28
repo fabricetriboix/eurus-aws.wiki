@@ -3,8 +3,8 @@
 To use this module in your Terraform, refer to the below module example:
 
 ```hcl
-module "modules_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=modules-bootstrap-v0.1.2"
+module "module_bootstrap" {
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -62,25 +62,6 @@ module "modules_bootstrap" {
 
 # Changelog
 
-## `v0.1.2` (2025-12-28)
-
-- :twisted_rightwards_arrows:**[PR #21](https://github.com/fabricetriboix/eurus-aws/pull/21)** - fix(bootstrap): Release bootstrap module
-
-## `v0.1.1` (2025-12-28)
-
-- :twisted_rightwards_arrows:**[PR #19](https://github.com/fabricetriboix/eurus-aws/pull/19)** - fix(bootstrap): Try again to trigger a release of the bootstrap module
-
 ## `v0.1.0` (2025-12-28)
 
-- :twisted_rightwards_arrows:**[PR #15](https://github.com/fabricetriboix/eurus-aws/pull/15)** - feat(bootstrap): Fix errors in bootstrap TF module, add bootstrap unit
-- First version of bootstrap module
-- wip
-- Address checkov concerns
-- Add Source tag for bootstrap module
-- Use versions for TF modules
-- bugfix
-- pin version
-- Fix TF validation issues
-- Fix a few minor things
-- Fix typo
-- Skip checkov false positives
+- :twisted_rightwards_arrows:**[PR #22](https://github.com/fabricetriboix/eurus-aws/pull/22)** - fix(tags): Make TF tags better
