@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "bootstrap_nonprod" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-nonprod-v0.2.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-nonprod-v0.2.1"
 
   # See inputs below for additional required parameters
 }
@@ -44,6 +44,11 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.2.1` (2025-12-29)
+
+- :twisted_rightwards_arrows:**[PR #27](https://github.com/fabricetriboix/eurus-aws/pull/27)** - fix(bootstrap): Add TG & useful tags
+- fix(bootstrap): Add TG and useful tags
 
 ## `v0.2.0` (2025-12-29)
 
