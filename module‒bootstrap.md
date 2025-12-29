@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -61,6 +61,11 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.1` (2025-12-29)
+
+- :twisted_rightwards_arrows:**[PR #23](https://github.com/fabricetriboix/eurus-aws/pull/23)** - fix(bootstrap): Fix bugs raised by TF plan
+- Use convention over parameters for KMS key alias
 
 ## `v0.1.0` (2025-12-28)
 
