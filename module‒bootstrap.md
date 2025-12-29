@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.2"
 
   # See inputs below for additional required parameters
 }
@@ -61,6 +61,10 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.2` (2025-12-29)
+
+- :twisted_rightwards_arrows:**[PR #25](https://github.com/fabricetriboix/eurus-aws/pull/25)** - fix(bootstrap): Fix error in TF code
 
 ## `v0.1.1` (2025-12-29)
 
