@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.2"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.3"
 
   # See inputs below for additional required parameters
 }
@@ -45,6 +45,7 @@ module "module_bootstrap" {
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
+| <a name="input_is_common"></a> [is\_common](#input\_is\_common) | Whether the target bootstrap is a 'common' account or not | `bool` | n/a | yes |
 | <a name="input_org"></a> [org](#input\_org) | Organisation this projects belongs to | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | The project for this bootstrap | `string` | n/a | yes |
 | <a name="input_realm"></a> [realm](#input\_realm) | In which realm to deploy this bootstrap module (typically nonprod or prod) | `string` | n/a | yes |
@@ -61,6 +62,12 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.3` (2026-01-02)
+
+- :twisted_rightwards_arrows:**[PR #28](https://github.com/fabricetriboix/eurus-aws/pull/28)** - fix(bootstrap): Rename nonprod -> common-nonprod
+- fix(bootstrap): Rename nonprod -> common-nonprod<br><br>Also, update the docs and fix tags.
+- bugfix
 
 ## `v0.1.2` (2025-12-29)
 

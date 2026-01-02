@@ -5,17 +5,13 @@
 <ul>
   <li>
     <details>
-      <summary><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod"><b>bootstrap-nonprod</b></a></summary>
+      <summary><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod"><b>bootstrap-common-nonprod</b></a></summary>
       <ul>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#usage">Usage</a></li>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#attributes">Attributes</a></li>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#changelog">Changelog</a>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#usage">Usage</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#attributes">Attributes</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#changelog">Changelog</a>
           <ul>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#v021-2025-12-29">v0.2.1 (2025-12-29)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#v020-2025-12-29">v0.2.0 (2025-12-29)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#v013-2025-12-29">v0.1.3 (2025-12-29)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#v012-2025-12-29">v0.1.2 (2025-12-29)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod#v011-2025-12-28">v0.1.1 (2025-12-28)</a></li>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#v010-2026-01-02">v0.1.0 (2026-01-02)</a></li>
           </ul>
         </li>
       </ul>
@@ -43,6 +39,7 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/module‒bootstrap#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/module‒bootstrap#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/module‒bootstrap#v013-2026-01-02">v0.1.3 (2026-01-02)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/module‒bootstrap#v012-2025-12-29">v0.1.2 (2025-12-29)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/module‒bootstrap#v011-2025-12-29">v0.1.1 (2025-12-29)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/module‒bootstrap#v010-2025-12-28">v0.1.0 (2025-12-28)</a></li>

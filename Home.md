@@ -7,9 +7,9 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [bootstrap-nonprod](/fabricetriboix/eurus-aws/wiki/bootstrap‒nonprod) | v0.2.1 |
+| [bootstrap-common-nonprod](/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod) | v0.1.0 |
 | [feature-networking](/fabricetriboix/eurus-aws/wiki/feature‒networking) | v0.1.0 |
-| [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.1.2 |
+| [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.1.3 |
 
 ## How to Use
 
