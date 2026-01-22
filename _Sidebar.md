@@ -11,6 +11,7 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#v013-2026-01-22">v0.1.3 (2026-01-22)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#v012-2026-01-02">v0.1.2 (2026-01-02)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#v011-2026-01-02">v0.1.1 (2026-01-02)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod#v010-2026-01-02">v0.1.0 (2026-01-02)</a></li>

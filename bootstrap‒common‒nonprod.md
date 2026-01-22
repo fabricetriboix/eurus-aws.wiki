@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "bootstrap_common_nonprod" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-common-nonprod-v0.1.2"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-common-nonprod-v0.1.3"
 
   # See inputs below for additional required parameters
 }
@@ -15,9 +15,7 @@ module "bootstrap_common_nonprod" {
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
 
-| Name | Version |
-|------|---------|
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.17.0 |
+No requirements.
 
 ## Providers
 
@@ -49,6 +47,11 @@ No inputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.3` (2026-01-22)
+
+- :twisted_rightwards_arrows:**[PR #32](https://github.com/fabricetriboix/eurus-aws/pull/32)** - fix(terragrunt): Add a global.hcl file
+- Add `globals.hcl`
 
 ## `v0.1.2` (2026-01-02)
 
