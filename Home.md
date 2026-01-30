@@ -9,7 +9,7 @@ providing an overview of their functionality and the latest versions.
 | -- | -- |
 | [bootstrap-common-nonprod](/fabricetriboix/eurus-aws/wiki/bootstrap‒common‒nonprod) | v0.1.3 |
 | [feature-networking](/fabricetriboix/eurus-aws/wiki/feature‒networking) | v0.1.0 |
-| [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.1.4 |
+| [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.2.0 |
 
 ## How to Use
 

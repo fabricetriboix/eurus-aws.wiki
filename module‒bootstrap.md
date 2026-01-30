@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.1.4"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -37,7 +37,6 @@ module "module_bootstrap" {
 
 | Name | Type |
 |------|------|
-| [aws_dynamodb_table.tf_locks](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/dynamodb_table) | resource |
 | [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
 | [aws_region.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/region) | data source |
 
@@ -55,13 +54,16 @@ module "module_bootstrap" {
 | Name | Description |
 |------|-------------|
 | <a name="output_bucket"></a> [bucket](#output\_bucket) | Name of the bucket where the TF states are stored |
-| <a name="output_kms_alias"></a> [kms\_alias](#output\_kms\_alias) | Alias of the KMS key used to encrypt the S3 buckets and the DynamoDB table |
-| <a name="output_lock_table"></a> [lock\_table](#output\_lock\_table) | Name of the DynamoDB table where TF locks are managed |
+| <a name="output_kms_alias"></a> [kms\_alias](#output\_kms\_alias) | Alias of the KMS key used to encrypt the S3 bucket |
 | <a name="output_logs_bucket"></a> [logs\_bucket](#output\_logs\_bucket) | Name of the bucket where the access logs for the TF states bucket are stored |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.2.0` (2026-01-30)
+
+- :twisted_rightwards_arrows:**[PR #33](https://github.com/fabricetriboix/eurus-aws/pull/33)** - feat(bootstrap): Remove DynamoDB table for tofu locks
 
 ## `v0.1.4` (2026-01-02)
 
