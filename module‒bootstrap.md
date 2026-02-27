@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.2.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.2.1"
 
   # See inputs below for additional required parameters
 }
@@ -21,9 +21,7 @@ module "module_bootstrap" {
 
 ## Providers
 
-| Name | Version |
-|------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.17.0 |
+No providers.
 
 ## Modules
 
@@ -35,19 +33,18 @@ module "module_bootstrap" {
 
 ## Resources
 
-| Name | Type |
-|------|------|
-| [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
-| [aws_region.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/region) | data source |
+No resources.
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_is_common"></a> [is\_common](#input\_is\_common) | Whether the target bootstrap is a 'common' account or not | `bool` | n/a | yes |
+| <a name="input_account_id"></a> [account\_id](#input\_account\_id) | ID of the AWS account to bootstrap | `string` | n/a | yes |
+| <a name="input_account_type"></a> [account\_type](#input\_account\_type) | The account type of the AWS account to bootstrap (must be either `common` or `app`) | `string` | n/a | yes |
 | <a name="input_org"></a> [org](#input\_org) | Organisation this projects belongs to | `string` | n/a | yes |
-| <a name="input_project"></a> [project](#input\_project) | The project for this bootstrap | `string` | n/a | yes |
-| <a name="input_realm"></a> [realm](#input\_realm) | In which realm to deploy this bootstrap module (typically nonprod or prod) | `string` | n/a | yes |
+| <a name="input_project"></a> [project](#input\_project) | The project name of the platform to bootstrap | `string` | n/a | yes |
+| <a name="input_realm"></a> [realm](#input\_realm) | Realm the AWS account belongs to (typically `nonprod` or `prod`) | `string` | n/a | yes |
+| <a name="input_region"></a> [region](#input\_region) | The region where the platform to bootstrap is located | `string` | n/a | yes |
 
 ## Outputs
 
@@ -60,6 +57,12 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.2.1` (2026-02-27)
+
+- :twisted_rightwards_arrows:**[PR #36](https://github.com/fabricetriboix/eurus-aws/pull/36)** - feat(bootstrap): Use one boostrap unit for all accounts
+- Update doc + explicitely set the account ID and region in the bootstrap module
+- minor changes
 
 ## `v0.2.0` (2026-01-30)
 
