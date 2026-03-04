@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.2.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.2.2"
 
   # See inputs below for additional required parameters
 }
@@ -21,7 +21,9 @@ module "module_bootstrap" {
 
 ## Providers
 
-No providers.
+| Name | Version |
+|------|---------|
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.17.0 |
 
 ## Modules
 
@@ -33,7 +35,11 @@ No providers.
 
 ## Resources
 
-No resources.
+| Name | Type |
+|------|------|
+| [aws_iam_role.tf_role](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role) | resource |
+| [aws_iam_role_policy_attachment.tf_role_attachment](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role_policy_attachment) | resource |
+| [aws_iam_policy_document.tf_role_assume_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 
 ## Inputs
 
@@ -41,6 +47,7 @@ No resources.
 |------|-------------|------|---------|:--------:|
 | <a name="input_account_id"></a> [account\_id](#input\_account\_id) | ID of the AWS account to bootstrap | `string` | n/a | yes |
 | <a name="input_account_type"></a> [account\_type](#input\_account\_type) | The account type of the AWS account to bootstrap (must be either `common` or `app`) | `string` | n/a | yes |
+| <a name="input_management_github_role_arn"></a> [management\_github\_role\_arn](#input\_management\_github\_role\_arn) | The ARN of the GitHub role in the management account | `string` | n/a | yes |
 | <a name="input_org"></a> [org](#input\_org) | Organisation this projects belongs to | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | The project name of the platform to bootstrap | `string` | n/a | yes |
 | <a name="input_realm"></a> [realm](#input\_realm) | Realm the AWS account belongs to (typically `nonprod` or `prod`) | `string` | n/a | yes |
@@ -57,6 +64,15 @@ No resources.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.2.2` (2026-03-04)
+
+- :twisted_rightwards_arrows:**[PR #37](https://github.com/fabricetriboix/eurus-aws/pull/37)** - fix(bootstrap): Add IAM role in management account for github workflows
+- finalise
+- bugfixes
+- Try to hide skipped checkov checks
+- Workaround checkov complaints
+- Another workaround
 
 ## `v0.2.1` (2026-02-27)
 
