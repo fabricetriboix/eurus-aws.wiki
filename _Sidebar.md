@@ -28,6 +28,7 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#v020-2026-05-14">v0.2.0 (2026-05-14)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#v010-2026-05-14">v0.1.0 (2026-05-14)</a></li>
           </ul>
         </li>

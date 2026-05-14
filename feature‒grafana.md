@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_grafana" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-grafana-v0.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-grafana-v0.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -55,6 +55,10 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.2.0` (2026-05-14)
+
+- :twisted_rightwards_arrows:**[PR #58](https://github.com/fabricetriboix/eurus-aws/pull/58)** - fix(grafana): Disable the Grafana feature by default
 
 ## `v0.1.0` (2026-05-14)
 

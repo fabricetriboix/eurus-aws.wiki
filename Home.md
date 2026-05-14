@@ -8,7 +8,7 @@ providing an overview of their functionality and the latest versions.
 | Module Name | Latest Version |
 | -- | -- |
 | [bootstrap-all](/fabricetriboix/eurus-aws/wiki/bootstrap‒all) | v0.3.0 |
-| [feature-grafana](/fabricetriboix/eurus-aws/wiki/feature‒grafana) | v0.1.0 |
+| [feature-grafana](/fabricetriboix/eurus-aws/wiki/feature‒grafana) | v0.2.0 |
 | [feature-networking](/fabricetriboix/eurus-aws/wiki/feature‒networking) | v0.2.1 |
 | [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.3.0 |
 
