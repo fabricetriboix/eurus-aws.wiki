@@ -22,16 +22,13 @@
   </li>
   <li>
     <details>
-      <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana"><b>feature-grafana</b></a></summary>
+      <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg"><b>feature-amg</b></a></summary>
       <ul>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#usage">Usage</a></li>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#attributes">Attributes</a></li>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#changelog">Changelog</a>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#usage">Usage</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#attributes">Attributes</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#changelog">Changelog</a>
           <ul>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#v030-2026-06-18">v0.3.0 (2026-06-18)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#v021-2026-05-15">v0.2.1 (2026-05-15)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#v020-2026-05-14">v0.2.0 (2026-05-14)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒grafana#v010-2026-05-14">v0.1.0 (2026-05-14)</a></li>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v010-2026-06-19">v0.1.0 (2026-06-19)</a></li>
           </ul>
         </li>
       </ul>
