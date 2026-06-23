@@ -36,6 +36,20 @@
   </li>
   <li>
     <details>
+      <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp"><b>feature-amp</b></a></summary>
+      <ul>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#usage">Usage</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#attributes">Attributes</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#changelog">Changelog</a>
+          <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#v010-2026-06-23">v0.1.0 (2026-06-23)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
       <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking"><b>feature-networking</b></a></summary>
       <ul>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#usage">Usage</a></li>
