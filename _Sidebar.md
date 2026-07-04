@@ -42,6 +42,7 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#v011-2026-07-04">v0.1.1 (2026-07-04)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amp#v010-2026-06-23">v0.1.0 (2026-06-23)</a></li>
           </ul>
         </li>

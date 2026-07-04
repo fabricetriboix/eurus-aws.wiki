@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_amp" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v0.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v0.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -37,6 +37,7 @@ module "feature_amp" {
 |------|------|
 | [aws_cloudwatch_log_group.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/cloudwatch_log_group) | resource |
 | [aws_prometheus_workspace.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/prometheus_workspace) | resource |
+| [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
 
 ## Inputs
 
@@ -55,6 +56,22 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.1` (2026-07-04)
+
+- :twisted_rightwards_arrows:**[PR #71](https://github.com/fabricetriboix/eurus-aws/pull/71)** - fix(amp): Deploy AMP to common-nonprod
+- fix(amp): Fix KMS permissions
+- fix(amp): Fix AMP's KMS key policy
+- fix(amp): Fix wrong syntax
+- fix(amp): Fix formatting
+- fix(amp): Force KMS key to be updated before it is used
+- fix(amp): Debug
+- fix(amp): Fix formatting
+- fix(amp): Temporarily ignore Checkov error
+- fix(amp): Try again ignoring checkov
+- fix(amp): Deploy from branch temporarily
+- fix(amp): Fix AMP logging config
+- fix(amp): Fix formatting
 
 ## `v0.1.0` (2026-06-23)
 
