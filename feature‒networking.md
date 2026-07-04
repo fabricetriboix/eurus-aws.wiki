@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.3.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.4.0"
 
   # See inputs below for additional required parameters
 }
@@ -78,6 +78,11 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.4.0` (2026-07-04)
+
+- :twisted_rightwards_arrows:**[PR #75](https://github.com/fabricetriboix/eurus-aws/pull/75)** - feat(dev): Deploy networking in dev
+- feat(dev): Allow no secondary CIDR for VPCs
 
 ## `v0.3.0` (2026-06-18)
 

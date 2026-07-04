@@ -57,6 +57,7 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v040-2026-07-04">v0.4.0 (2026-07-04)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v030-2026-06-18">v0.3.0 (2026-06-18)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v021-2026-04-12">v0.2.1 (2026-04-12)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v020-2026-04-09">v0.2.0 (2026-04-09)</a></li>
