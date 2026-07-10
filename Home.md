@@ -10,10 +10,10 @@ providing an overview of their functionality and the latest versions.
 | [bootstrap-all](/fabricetriboix/eurus-aws/wiki/bootstrap‒all) | v0.3.0 |
 | [feature-amg](/fabricetriboix/eurus-aws/wiki/feature‒amg) | v0.1.0 |
 | [feature-amp](/fabricetriboix/eurus-aws/wiki/feature‒amp) | v0.1.1 |
-| [feature-ecs-plf](/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf) | v0.1.1 |
+| [feature-ecs-plf](/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf) | v0.1.2 |
 | [feature-networking](/fabricetriboix/eurus-aws/wiki/feature‒networking) | v0.4.1 |
 | [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.3.0 |
-| [module-ecs-cluster](/fabricetriboix/eurus-aws/wiki/module‒ecs‒cluster) | v0.1.2 |
+| [module-ecs-cluster](/fabricetriboix/eurus-aws/wiki/module‒ecs‒cluster) | v0.1.3 |
 
 ## How to Use
 

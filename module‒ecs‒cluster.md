@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_ecs_cluster" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-ecs-cluster-v0.1.2"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-ecs-cluster-v0.1.3"
 
   # See inputs below for additional required parameters
 }
@@ -56,6 +56,10 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.3` (2026-07-10)
+
+- :twisted_rightwards_arrows:**[PR #90](https://github.com/fabricetriboix/eurus-aws/pull/90)** - fix(ecs): Fix bug in ecs-cluster module
 
 ## `v0.1.2` (2026-07-10)
 
