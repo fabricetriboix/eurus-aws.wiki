@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_ecs_plf" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecs-plf-v0.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecs-plf-v0.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -27,7 +27,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_ecs_cluster"></a> [ecs\_cluster](#module\_ecs\_cluster) | git::https://github.com/fabricetriboix/eurus-aws.git//module/ecs-cluster | feat-ecs-cluster |
+| <a name="module_ecs_cluster"></a> [ecs\_cluster](#module\_ecs\_cluster) | git::https://github.com/fabricetriboix/eurus-aws.git// | module-ecs-cluster-v0.1.2 |
 
 ## Resources
 
@@ -50,6 +50,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.1` (2026-07-10)
+
+- :twisted_rightwards_arrows:**[PR #88](https://github.com/fabricetriboix/eurus-aws/pull/88)** - fix(ecs): Use module-ecs-cluster-v0.1.1
+- bugfix
+- fix(ecs): Use latest ecs-cluster module
 
 ## `v0.1.0` (2026-07-10)
 
