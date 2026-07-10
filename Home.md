@@ -13,7 +13,7 @@ providing an overview of their functionality and the latest versions.
 | [feature-ecs-plf](/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf) | v0.1.0 |
 | [feature-networking](/fabricetriboix/eurus-aws/wiki/feature‒networking) | v0.4.1 |
 | [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.3.0 |
-| [module-ecs-cluster](/fabricetriboix/eurus-aws/wiki/module‒ecs‒cluster) | v0.1.0 |
+| [module-ecs-cluster](/fabricetriboix/eurus-aws/wiki/module‒ecs‒cluster) | v0.1.1 |
 
 ## How to Use
 
