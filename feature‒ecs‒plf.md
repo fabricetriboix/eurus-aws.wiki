@@ -1,0 +1,59 @@
+# Usage
+
+To use this module in your Terraform, refer to the below module example:
+
+```hcl
+module "feature_ecs_plf" {
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecs-plf-v0.1.0"
+
+  # See inputs below for additional required parameters
+}
+```
+
+# Attributes
+
+<!-- BEGIN_TF_DOCS -->
+## Requirements
+
+| Name | Version |
+|------|---------|
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.17.0 |
+
+## Providers
+
+No providers.
+
+## Modules
+
+| Name | Source | Version |
+|------|--------|---------|
+| <a name="module_ecs_cluster"></a> [ecs\_cluster](#module\_ecs\_cluster) | git::https://github.com/fabricetriboix/eurus-aws.git//module/ecs-cluster | feat-ecs-cluster |
+
+## Resources
+
+No resources.
+
+## Inputs
+
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| <a name="input_env"></a> [env](#input\_env) | Name of the environment this platform ECS cluster will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
+| <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
+| <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
+| <a name="input_region"></a> [region](#input\_region) | Region where the platform ECS cluster will be deployed | `string` | n/a | yes |
+| <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | Number of days to retain platform ECS cluster logs | `number` | `30` | no |
+
+## Outputs
+
+No outputs.
+
+<!-- END_TF_DOCS -->
+
+# Changelog
+
+## `v0.1.0` (2026-07-10)
+
+- :twisted_rightwards_arrows:**[PR #85](https://github.com/fabricetriboix/eurus-aws/pull/85)** - feat(ecs): Add ECS cluster feature
+- feat(ecs): Add ecs-plf feature
+- feat(ecs): Fix TF code
+- feat(ecs): Address review comments
