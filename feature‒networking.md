@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.4.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.5.0"
 
   # See inputs below for additional required parameters
 }
@@ -61,6 +61,7 @@ module "feature_networking" {
 | <a name="input_availability_zones"></a> [availability\_zones](#input\_availability\_zones) | List of availability zones where to deploy the VPC | `list(string)` | n/a | yes |
 | <a name="input_cidr"></a> [cidr](#input\_cidr) | CIDR for the VPC | `string` | n/a | yes |
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this VPC will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
+| <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_platform_subnets"></a> [platform\_subnets](#input\_platform\_subnets) | CIDRs for platform subnets (used to deploy platform services). This list must have exactly the same number of items as `availability_zones`. | `list(string)` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
@@ -82,6 +83,13 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.5.0` (2026-07-14)
+
+- :twisted_rightwards_arrows:**[PR #96](https://github.com/fabricetriboix/eurus-aws/pull/96)** - fix(tags): Add feature version as an AWS tag
+- fix(tags): Also set feature version tag for the `networking` feature
+- fix(tags): Fix bug in TG code
+- fix(tags): Address review comments
 
 ## `v0.4.1` (2026-07-05)
 
