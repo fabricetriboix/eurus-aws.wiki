@@ -56,6 +56,20 @@
   </li>
   <li>
     <details>
+      <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒codeartifact"><b>feature-codeartifact</b></a></summary>
+      <ul>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒codeartifact#usage">Usage</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒codeartifact#attributes">Attributes</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒codeartifact#changelog">Changelog</a>
+          <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒codeartifact#v010-2026-08-17">v0.1.0 (2026-08-17)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
       <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf"><b>feature-ecs-plf</b></a></summary>
       <ul>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#usage">Usage</a></li>
