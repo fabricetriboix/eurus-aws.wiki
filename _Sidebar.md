@@ -71,6 +71,20 @@
   </li>
   <li>
     <details>
+      <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecr"><b>feature-ecr</b></a></summary>
+      <ul>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecr#usage">Usage</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecr#attributes">Attributes</a></li>
+        <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecr#changelog">Changelog</a>
+          <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecr#v010-2026-08-28">v0.1.0 (2026-08-28)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
       <summary><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf"><b>feature-ecs-plf</b></a></summary>
       <ul>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#usage">Usage</a></li>

@@ -11,6 +11,7 @@ providing an overview of their functionality and the latest versions.
 | [feature-amg](/fabricetriboix/eurus-aws/wiki/feature‒amg) | v0.3.0 |
 | [feature-amp](/fabricetriboix/eurus-aws/wiki/feature‒amp) | v0.4.0 |
 | [feature-codeartifact](/fabricetriboix/eurus-aws/wiki/feature‒codeartifact) | v0.1.1 |
+| [feature-ecr](/fabricetriboix/eurus-aws/wiki/feature‒ecr) | v0.1.0 |
 | [feature-ecs-plf](/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf) | v0.3.0 |
 | [feature-networking](/fabricetriboix/eurus-aws/wiki/feature‒networking) | v0.6.0 |
 | [module-bootstrap](/fabricetriboix/eurus-aws/wiki/module‒bootstrap) | v0.3.0 |
