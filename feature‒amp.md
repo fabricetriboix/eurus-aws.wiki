@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_amp" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v0.4.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v0.4.1"
 
   # See inputs below for additional required parameters
 }
@@ -57,6 +57,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.4.1` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #117](https://github.com/fabricetriboix/eurus-aws/pull/117)** - fix(amp): Standardise tags in the `amp` feature
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#117 -->
 
 ## `v0.4.0` (2026-07-14)
 
