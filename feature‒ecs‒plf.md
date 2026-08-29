@@ -39,10 +39,10 @@ No resources.
 |------|-------------|------|---------|:--------:|
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this platform ECS cluster will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
 | <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
+| <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | Number of days to retain platform ECS cluster logs | `number` | `30` | no |
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
 | <a name="input_region"></a> [region](#input\_region) | Region where the platform ECS cluster will be deployed | `string` | n/a | yes |
-| <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | Number of days to retain platform ECS cluster logs | `number` | `30` | no |
 
 ## Outputs
 

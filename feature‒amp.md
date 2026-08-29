@@ -45,10 +45,10 @@ module "feature_amp" {
 |------|-------------|------|---------|:--------:|
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this Amazon Managed Prometheus workspace will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
 | <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
+| <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | Number of days to retain Amazon Managed Prometheus logs | `number` | `30` | no |
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
 | <a name="input_region"></a> [region](#input\_region) | Region where the Amazon Managed Prometheus workspace will be deployed | `string` | n/a | yes |
-| <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | Number of days to retain Amazon Managed Prometheus logs | `number` | `30` | no |
 
 ## Outputs
 

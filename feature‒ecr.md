@@ -56,9 +56,9 @@ module "feature_ecr" {
 | <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
+| <a name="input_pull_account_ids"></a> [pull\_account\_ids](#input\_pull\_account\_ids) | List of IDs of AWS accounts that will be allowed to pull images from this ECR registry | `list(string)` | `[]` | no |
 | <a name="input_region"></a> [region](#input\_region) | Region where to manage the ECR registry | `string` | n/a | yes |
 | <a name="input_retention_in_days"></a> [retention\_in\_days](#input\_retention\_in\_days) | How many days to keep container images stored in ECR; set to 0 to keep forever. | `number` | n/a | yes |
-| <a name="input_pull_account_ids"></a> [pull\_account\_ids](#input\_pull\_account\_ids) | List of IDs of AWS accounts that will be allowed to pull images from this ECR registry | `list(string)` | `[]` | no |
 | <a name="input_source_account_ids"></a> [source\_account\_ids](#input\_source\_account\_ids) | List of IDs of AWS accounts that will be allowed to create repositories and push images into this ECR registry | `list(string)` | `[]` | no |
 
 ## Outputs

@@ -60,11 +60,6 @@ module "feature_networking" {
 |------|-------------|------|---------|:--------:|
 | <a name="input_availability_zones"></a> [availability\_zones](#input\_availability\_zones) | List of availability zones where to deploy the VPC | `list(string)` | n/a | yes |
 | <a name="input_cidr"></a> [cidr](#input\_cidr) | CIDR for the VPC | `string` | n/a | yes |
-| <a name="input_env"></a> [env](#input\_env) | Name of the environment this VPC will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
-| <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
-| <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
-| <a name="input_platform_subnets"></a> [platform\_subnets](#input\_platform\_subnets) | CIDRs for platform subnets (used to deploy platform services). This list must have exactly the same number of items as `availability_zones`. | `list(string)` | n/a | yes |
-| <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
 | <a name="input_dhcp_options_domain_name"></a> [dhcp\_options\_domain\_name](#input\_dhcp\_options\_domain\_name) | Domain name for the DHCP options | `string` | `null` | no |
 | <a name="input_dhcp_options_domain_name_servers"></a> [dhcp\_options\_domain\_name\_servers](#input\_dhcp\_options\_domain\_name\_servers) | Domain name servers for the DHCP options | `list(string)` | `null` | no |
 | <a name="input_dhcp_options_netbios_name_servers"></a> [dhcp\_options\_netbios\_name\_servers](#input\_dhcp\_options\_netbios\_name\_servers) | NetBIOS name servers for the DHCP options | `list(string)` | `null` | no |
@@ -73,7 +68,12 @@ module "feature_networking" {
 | <a name="input_egress_subnets"></a> [egress\_subnets](#input\_egress\_subnets) | CIDRs for egress subnets (used to manage egress traffic). This list must have the same number of items as `availability_zones`, or be null if no egress is needed. | `list(string)` | `null` | no |
 | <a name="input_enable_dhcp_options"></a> [enable\_dhcp\_options](#input\_enable\_dhcp\_options) | Whether to enable DHCP options for the VPC | `bool` | `false` | no |
 | <a name="input_enable_flow_logs"></a> [enable\_flow\_logs](#input\_enable\_flow\_logs) | Whether to enable flow logs for the VPC | `bool` | `true` | no |
+| <a name="input_env"></a> [env](#input\_env) | Name of the environment this VPC will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
+| <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
 | <a name="input_flow_logs_retention_days"></a> [flow\_logs\_retention\_days](#input\_flow\_logs\_retention\_days) | Retention days for flow logs | `number` | `30` | no |
+| <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
+| <a name="input_platform_subnets"></a> [platform\_subnets](#input\_platform\_subnets) | CIDRs for platform subnets (used to deploy platform services). This list must have exactly the same number of items as `availability_zones`. | `list(string)` | n/a | yes |
+| <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
 | <a name="input_secondary_cidrs"></a> [secondary\_cidrs](#input\_secondary\_cidrs) | Secondary CIDRs for the VPC (typically allocated by the network team to allow access to on-prem services) | `list(string)` | `[]` | no |
 
 ## Outputs

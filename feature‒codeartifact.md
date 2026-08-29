@@ -53,17 +53,17 @@ module "feature_codeartifact" {
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
+| <a name="input_accounts_with_pull_access"></a> [accounts\_with\_pull\_access](#input\_accounts\_with\_pull\_access) | List of IDs of AWS accounts that should be granted pull access to the approved repository; eg: ["123456789012", "123456789013"] | `list(string)` | `[]` | no |
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this CodeArtifact domain will be configured for (eg: dev, stg, prd) | `string` | n/a | yes |
 | <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
 | <a name="input_internal_formats"></a> [internal\_formats](#input\_internal\_formats) | List of internal package formats that should be made available; eg: ["npm", "pypi", "maven", "nuget"] | `list(string)` | n/a | yes |
+| <a name="input_internal_maven_namespace"></a> [internal\_maven\_namespace](#input\_internal\_maven\_namespace) | Namespace to use for internal Maven packages. This can be either `null`, in which case `com.{org}` will be used, or a non-empty string of at most 16 characters. This parameter is ignored if `internal_formats` does not contain `maven`. | `string` | `null` | no |
+| <a name="input_internal_packages_namespace"></a> [internal\_packages\_namespace](#input\_internal\_packages\_namespace) | Namespace (or prefix) to use for internal packages. This can be either `null`, in which case the organisation name will be used as the namespace, or a non-empty string of at most 16 characters. | `string` | `null` | no |
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
 | <a name="input_public_repositories"></a> [public\_repositories](#input\_public\_repositories) | List of public repositories that should be made available; eg: ["npmjs", "pypi"] | `list(string)` | n/a | yes |
 | <a name="input_realm"></a> [realm](#input\_realm) | Name of the realm this CodeArtifact domain will be configured for (eg: nonprod, prod) | `string` | n/a | yes |
 | <a name="input_region"></a> [region](#input\_region) | Region where the CodeArtifact domain will be configured | `string` | n/a | yes |
-| <a name="input_accounts_with_pull_access"></a> [accounts\_with\_pull\_access](#input\_accounts\_with\_pull\_access) | List of IDs of AWS accounts that should be granted pull access to the approved repository; eg: ["123456789012", "123456789013"] | `list(string)` | `[]` | no |
-| <a name="input_internal_maven_namespace"></a> [internal\_maven\_namespace](#input\_internal\_maven\_namespace) | Namespace to use for internal Maven packages. This can be either `null`, in which case `com.{org}` will be used, or a non-empty string of at most 16 characters. This parameter is ignored if `internal_formats` does not contain `maven`. | `string` | `null` | no |
-| <a name="input_internal_packages_namespace"></a> [internal\_packages\_namespace](#input\_internal\_packages\_namespace) | Namespace (or prefix) to use for internal packages. This can be either `null`, in which case the organisation name will be used as the namespace, or a non-empty string of at most 16 characters. | `string` | `null` | no |
 
 ## Outputs
 
