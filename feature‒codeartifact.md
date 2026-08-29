@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_codeartifact" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-codeartifact-v0.1.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-codeartifact-v0.1.2"
 
   # See inputs below for additional required parameters
 }
@@ -72,6 +72,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.2` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #120](https://github.com/fabricetriboix/eurus-aws/pull/120)** - fix(codeartifact): Standardise tags for the `codeartifact` feature
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#120 -->
 
 ## `v0.1.1` (2026-08-27)
 
