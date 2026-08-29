@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.6.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.6.1"
 
   # See inputs below for additional required parameters
 }
@@ -74,6 +74,7 @@ module "feature_networking" {
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_platform_subnets"></a> [platform\_subnets](#input\_platform\_subnets) | CIDRs for platform subnets (used to deploy platform services). This list must have exactly the same number of items as `availability_zones`. | `list(string)` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
+| <a name="input_region"></a> [region](#input\_region) | Region where to manage the VPC | `string` | n/a | yes |
 | <a name="input_secondary_cidrs"></a> [secondary\_cidrs](#input\_secondary\_cidrs) | Secondary CIDRs for the VPC (typically allocated by the network team to allow access to on-prem services) | `list(string)` | `[]` | no |
 
 ## Outputs
@@ -83,6 +84,13 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.6.1` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #124](https://github.com/fabricetriboix/eurus-aws/pull/124)** - fix(networking): Standardise tags for the `networking` feature
+- fix(networking): Add `region` variable
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#124 -->
 
 ## `v0.6.0` (2026-07-14)
 
