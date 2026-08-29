@@ -28,6 +28,7 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v040-2026-08-29">v0.4.0 (2026-08-29)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v030-2026-07-14">v0.3.0 (2026-07-14)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v020-2026-07-14">v0.2.0 (2026-07-14)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v010-2026-06-19">v0.1.0 (2026-06-19)</a></li>
