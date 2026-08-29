@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_ecs_plf" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecs-plf-v0.3.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecs-plf-v0.3.1"
 
   # See inputs below for additional required parameters
 }
@@ -51,6 +51,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.3.1` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #127](https://github.com/fabricetriboix/eurus-aws/pull/127)** - fix(ecs-plf): Standardise tags for the `ecs-plf` feature
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#127 -->
 
 ## `v0.3.0` (2026-07-14)
 
