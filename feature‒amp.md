@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_amp" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v0.4.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v0.4.2"
 
   # See inputs below for additional required parameters
 }
@@ -36,16 +36,24 @@ module "feature_amp" {
 | Name | Type |
 |------|------|
 | [aws_cloudwatch_log_group.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/cloudwatch_log_group) | resource |
+| [aws_iam_policy.amp_datasrc_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy) | resource |
+| [aws_iam_role.amp_datasrc](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role) | resource |
+| [aws_iam_role_policy_attachment.amp_datasrc_policy_attachment](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role_policy_attachment) | resource |
+| [aws_lambda_invocation.amg_datasrc](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/lambda_invocation) | resource |
 | [aws_prometheus_workspace.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/prometheus_workspace) | resource |
 | [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
+| [aws_iam_policy_document.amp_datasrc_assume_role_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
+| [aws_iam_policy_document.amp_datasrc_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
+| <a name="input_common_account_env"></a> [common\_account\_env](#input\_common\_account\_env) | Environment of the common account associated with this account | `string` | n/a | yes |
+| <a name="input_common_account_id"></a> [common\_account\_id](#input\_common\_account\_id) | ID of the common account associated with this account | `string` | n/a | yes |
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this Amazon Managed Prometheus workspace will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
 | <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
-| <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | Number of days to retain Amazon Managed Prometheus logs | `number` | `30` | no |
+| <a name="input_logs_retention_days"></a> [logs\_retention\_days](#input\_logs\_retention\_days) | Number of days to retain Amazon Managed Prometheus logs | `number` | `30` | no |
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
 | <a name="input_region"></a> [region](#input\_region) | Region where the Amazon Managed Prometheus workspace will be deployed | `string` | n/a | yes |
@@ -57,6 +65,18 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.4.2` (2026-09-09)
+
+- :twisted_rightwards_arrows:**[PR #133](https://github.com/fabricetriboix/eurus-aws/pull/133)** - fix(amg): Make `amp` a data source of `amg`
+- fix(amg): WIP
+- fix(amp): Address review comments
+- fix(amg): Ensure `Name` and `Purpose` tags
+- fix(amg): Fix Lambda invocation
+- fix(amg): Try to fix failing Lambda invocation
+- fix(amg): Address review comments
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#133 -->
 
 ## `v0.4.1` (2026-08-29)
 
