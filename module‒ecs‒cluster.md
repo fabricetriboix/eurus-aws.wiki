@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_ecs_cluster" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-ecs-cluster-v0.1.3"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-ecs-cluster-v0.1.4"
 
   # See inputs below for additional required parameters
 }
@@ -44,7 +44,7 @@ No requirements.
 | <a name="input_cluster_name_suffix"></a> [cluster\_name\_suffix](#input\_cluster\_name\_suffix) | The suffix of the ECS cluster name | `string` | n/a | yes |
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this ECS cluster will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
 | <a name="input_extra_tags"></a> [extra\_tags](#input\_extra\_tags) | Extra tags to add to the ECS cluster | `map(string)` | `{}` | no |
-| <a name="input_log_retention_days"></a> [log\_retention\_days](#input\_log\_retention\_days) | The number of days to retain the logs of the ECS cluster | `number` | `30` | no |
+| <a name="input_logs_retention_days"></a> [logs\_retention\_days](#input\_logs\_retention\_days) | The number of days to retain the logs of the ECS cluster | `number` | `365` | no |
 | <a name="input_org"></a> [org](#input\_org) | The organization name | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | The project name | `string` | n/a | yes |
 | <a name="input_region"></a> [region](#input\_region) | The region where the ECS cluster is located | `string` | n/a | yes |
@@ -56,6 +56,14 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.1.4` (2026-09-10)
+
+- :twisted_rightwards_arrows:**[PR #138](https://github.com/fabricetriboix/eurus-aws/pull/138)** - fix(ecs)!: Rename `log_retention_days` to `logs_retention_days`
+- fix(ecs): Rename `log_retention_days` to `logs_retention_days`
+- fix(ecs): Make checkov happy
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#138 -->
 
 ## `v0.1.3` (2026-07-10)
 
