@@ -9,7 +9,7 @@ providing an overview of their functionality and the latest versions.
 | -- | -- |
 | [bootstrap-all](/fabricetriboix/eurus-aws/wiki/bootstrap‒all) | v1.0.0 |
 | [feature-amg](/fabricetriboix/eurus-aws/wiki/feature‒amg) | v0.4.4 |
-| [feature-amp](/fabricetriboix/eurus-aws/wiki/feature‒amp) | v0.4.2 |
+| [feature-amp](/fabricetriboix/eurus-aws/wiki/feature‒amp) | v0.4.3 |
 | [feature-codeartifact](/fabricetriboix/eurus-aws/wiki/feature‒codeartifact) | v0.1.2 |
 | [feature-ecr](/fabricetriboix/eurus-aws/wiki/feature‒ecr) | v0.1.1 |
 | [feature-ecs-plf](/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf) | v1.0.0 |
