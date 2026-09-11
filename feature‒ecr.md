@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_ecr" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v0.1.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -29,7 +29,7 @@ module "feature_ecr" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.1.1-1 |
+| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.2.1-1 |
 
 ## Resources
 
@@ -68,6 +68,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.0` (2026-09-11)
+
+- :twisted_rightwards_arrows:**[PR #153](https://github.com/fabricetriboix/eurus-aws/pull/153)** - fix(ecr)!: Use new TF bucket + other fixes
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#153 -->
 
 ## `v0.1.1` (2026-08-29)
 
