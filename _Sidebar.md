@@ -98,11 +98,11 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#v200-2026-09-11">v2.0.0 (2026-09-11)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#v100-2026-09-10">v1.0.0 (2026-09-10)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#v032-2026-09-10">v0.3.2 (2026-09-10)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#v031-2026-08-29">v0.3.1 (2026-08-29)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#v030-2026-07-14">v0.3.0 (2026-07-14)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒ecs‒plf#v020-2026-07-14">v0.2.0 (2026-07-14)</a></li>
           </ul>
         </li>
       </ul>
