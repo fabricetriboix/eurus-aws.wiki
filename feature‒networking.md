@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.6.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.6.2"
 
   # See inputs below for additional required parameters
 }
@@ -29,7 +29,7 @@ module "feature_networking" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.1.1-1 |
+| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.2.1-1 |
 
 ## Resources
 
@@ -84,6 +84,13 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.6.2` (2026-09-11)
+
+- :twisted_rightwards_arrows:**[PR #145](https://github.com/fabricetriboix/eurus-aws/pull/145)** - fix(networking): Use new TF bucket
+- Fix tags
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#145 -->
 
 ## `v0.6.1` (2026-08-29)
 
