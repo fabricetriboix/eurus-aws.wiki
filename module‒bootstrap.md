@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v0.3.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -29,9 +29,9 @@ module "module_bootstrap" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.1.1-1 |
-| <a name="module_logs_bucket"></a> [logs\_bucket](#module\_logs\_bucket) | git::https://github.com/fabricetriboix/terraform-aws-s3-bucket.git | v5.9.1-1 |
-| <a name="module_tf_bucket"></a> [tf\_bucket](#module\_tf\_bucket) | git::https://github.com/fabricetriboix/terraform-aws-s3-bucket.git | v5.9.1-1 |
+| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.2.1-1 |
+| <a name="module_logs_bucket"></a> [logs\_bucket](#module\_logs\_bucket) | git::https://github.com/fabricetriboix/terraform-aws-s3-bucket.git | v5.15.4-1 |
+| <a name="module_tf_bucket"></a> [tf\_bucket](#module\_tf\_bucket) | git::https://github.com/fabricetriboix/terraform-aws-s3-bucket.git | v5.15.4-1 |
 
 ## Resources
 
@@ -64,6 +64,12 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.0` (2026-09-11)
+
+- :twisted_rightwards_arrows:**[PR #143](https://github.com/fabricetriboix/eurus-aws/pull/143)** - fix(bootstrap)!: Make bucket names unique
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#143 -->
 
 ## `v0.3.0` (2026-03-04)
 
