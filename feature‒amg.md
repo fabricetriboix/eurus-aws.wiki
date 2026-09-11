@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_amg" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amg-v0.4.3"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amg-v0.4.4"
 
   # See inputs below for additional required parameters
 }
@@ -31,7 +31,7 @@ module "feature_amg" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.1.1-1 |
+| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.2.1-1 |
 
 ## Resources
 
@@ -75,6 +75,14 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v0.4.4` (2026-09-11)
+
+- :twisted_rightwards_arrows:**[PR #146](https://github.com/fabricetriboix/eurus-aws/pull/146)** - fix(amg): Use new TF bucket & other fixes
+- fix(amg): Use new TF bucket
+- Fix error in TG code
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#146 -->
 
 ## `v0.4.3` (2026-09-09)
 
