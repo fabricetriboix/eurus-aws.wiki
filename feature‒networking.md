@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v0.6.2"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -84,6 +84,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.0` (2026-09-11)
+
+- :twisted_rightwards_arrows:**[PR #151](https://github.com/fabricetriboix/eurus-aws/pull/151)** - fix(networking)!: Use new TF bucket & bump major version
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#151 -->
 
 ## `v0.6.2` (2026-09-11)
 
