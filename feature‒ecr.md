@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_ecr" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v1.0.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -29,6 +29,7 @@ module "feature_ecr" {
 
 | Name | Source | Version |
 |------|--------|---------|
+| <a name="module_ecr_bucket"></a> [ecr\_bucket](#module\_ecr\_bucket) | git::https://github.com/fabricetriboix/terraform-aws-s3-bucket.git | v5.15.4-1 |
 | <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.2.1-1 |
 
 ## Resources
@@ -63,11 +64,21 @@ module "feature_ecr" {
 
 ## Outputs
 
-No outputs.
+| Name | Description |
+|------|-------------|
+| <a name="output_bucket_name"></a> [bucket\_name](#output\_bucket\_name) | Name of the S3 bucket used to store ECR-related artifacts |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2026-09-16)
+
+- :twisted_rightwards_arrows:**[PR #162](https://github.com/fabricetriboix/eurus-aws/pull/162)** - fix(ecr): Add an S3 bucket to the `ecr` feature for SBOMs etc.
+- fix(ecr): Fix error in TF code
+- fix(ecr): Output artifact bucket name
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#162 -->
 
 ## `v1.0.0` (2026-09-11)
 
