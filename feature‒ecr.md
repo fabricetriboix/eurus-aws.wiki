@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_ecr" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v1.0.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v1.0.2"
 
   # See inputs below for additional required parameters
 }
@@ -71,6 +71,12 @@ module "feature_ecr" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.2` (2026-09-16)
+
+- :twisted_rightwards_arrows:**[PR #166](https://github.com/fabricetriboix/eurus-aws/pull/166)** - fix(ecr): Make `ecr` feature work when retention is 0
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#166 -->
 
 ## `v1.0.1` (2026-09-16)
 
