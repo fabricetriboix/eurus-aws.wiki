@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "bootstrap_all" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-all-v1.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-all-v1.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -31,11 +31,11 @@ No modules.
 
 | Name | Type |
 |------|------|
-| [aws_iam_policy.assume_subaccount](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy) | resource |
+| [aws_iam_policy.assume_subaccounts](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy) | resource |
 | [aws_iam_role.github_actions_role](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role) | resource |
 | [aws_iam_role_policy_attachment.github_actions_role_policy_attachment](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role_policy_attachment) | resource |
 | [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
-| [aws_iam_policy_document.assume_subaccount](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
+| [aws_iam_policy_document.assume_subaccounts](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 | [aws_iam_policy_document.github_actions_assume_role_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 
 ## Inputs
@@ -43,7 +43,7 @@ No modules.
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
 | <a name="input_accounts"></a> [accounts](#input\_accounts) | A map of AWS accounts to bootstrap | <pre>map(object({<br/>    id    = string<br/>    type  = string<br/>    realm = string<br/>  }))</pre> | n/a | yes |
-| <a name="input_region"></a> [region](#input\_region) | The region where to run the boostrap | `string` | n/a | yes |
+| <a name="input_regions"></a> [regions](#input\_regions) | List of regions (the first one is the primary region) | `list(string)` | n/a | yes |
 
 ## Outputs
 
@@ -52,6 +52,15 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.0` (2026-11-21)
+
+- :twisted_rightwards_arrows:**[PR #191](https://github.com/fabricetriboix/eurus-aws/pull/191)** - feat(bootstrap): Make bootstrap multi-region
+- feat(bootstrap): Fix bootstrap/all
+- feat(bootstrap): Clean up dead code
+- feat(bootstrap): Update accounts.hcl template
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#191 -->
 
 ## `v1.1.0` (2026-11-11)
 

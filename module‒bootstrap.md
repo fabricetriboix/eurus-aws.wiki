@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v1.0.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -45,7 +45,7 @@ module "module_bootstrap" {
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_account_id"></a> [account\_id](#input\_account\_id) | ID of the AWS account to bootstrap | `string` | n/a | yes |
+| <a name="input_account_name"></a> [account\_name](#input\_account\_name) | The name of the AWS account to bootstrap | `string` | n/a | yes |
 | <a name="input_account_type"></a> [account\_type](#input\_account\_type) | The account type of the AWS account to bootstrap (must be either `common` or `app`) | `string` | n/a | yes |
 | <a name="input_management_github_role_arn"></a> [management\_github\_role\_arn](#input\_management\_github\_role\_arn) | The ARN of the GitHub role in the management account | `string` | n/a | yes |
 | <a name="input_org"></a> [org](#input\_org) | Organisation this projects belongs to | `string` | n/a | yes |
@@ -64,6 +64,13 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2026-11-21)
+
+- :twisted_rightwards_arrows:**[PR #191](https://github.com/fabricetriboix/eurus-aws/pull/191)** - feat(bootstrap): Make bootstrap multi-region
+- feat(bootstrap): Clean up dead code
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#191 -->
 
 ## `v1.0.0` (2026-09-11)
 
