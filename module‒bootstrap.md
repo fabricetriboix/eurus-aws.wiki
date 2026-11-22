@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v1.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v1.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -64,6 +64,12 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.1` (2026-11-22)
+
+- :twisted_rightwards_arrows:**[PR #192](https://github.com/fabricetriboix/eurus-aws/pull/192)** - fix(bootstrap): Limit account name size in `bootstrap` module
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#192 -->
 
 ## `v1.1.0` (2026-11-21)
 
