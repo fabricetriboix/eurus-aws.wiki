@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [bootstrap-all](/fabricetriboix/eurus-aws/wiki/bootstrap‒all) | v1.2.0 |
+| [bootstrap-all](/fabricetriboix/eurus-aws/wiki/bootstrap‒all) | v1.2.1 |
 | [feature-amg](/fabricetriboix/eurus-aws/wiki/feature‒amg) | v1.0.0 |
 | [feature-amp](/fabricetriboix/eurus-aws/wiki/feature‒amp) | v1.0.0 |
 | [feature-codeartifact](/fabricetriboix/eurus-aws/wiki/feature‒codeartifact) | v1.0.0 |

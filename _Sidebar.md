@@ -11,11 +11,11 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#v121-2026-11-22">v1.2.1 (2026-11-22)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#v120-2026-11-21">v1.2.0 (2026-11-21)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#v110-2026-11-11">v1.1.0 (2026-11-11)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#v100-2026-09-11">v1.0.0 (2026-09-11)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#v030-2026-03-04">v0.3.0 (2026-03-04)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/bootstrap‒all#v020-2026-03-04">v0.2.0 (2026-03-04)</a></li>
           </ul>
         </li>
       </ul>
