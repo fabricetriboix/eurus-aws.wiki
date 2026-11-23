@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "module_bootstrap" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v1.1.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=module-bootstrap-v1.1.2"
 
   # See inputs below for additional required parameters
 }
@@ -47,7 +47,8 @@ module "module_bootstrap" {
 |------|-------------|------|---------|:--------:|
 | <a name="input_account_name"></a> [account\_name](#input\_account\_name) | The name of the AWS account to bootstrap | `string` | n/a | yes |
 | <a name="input_account_type"></a> [account\_type](#input\_account\_type) | The account type of the AWS account to bootstrap (must be either `common` or `app`) | `string` | n/a | yes |
-| <a name="input_management_github_role_arn"></a> [management\_github\_role\_arn](#input\_management\_github\_role\_arn) | The ARN of the GitHub role in the management account | `string` | n/a | yes |
+| <a name="input_create_tf_role"></a> [create\_tf\_role](#input\_create\_tf\_role) | Whether to create an IAM role for OpenTofu | `bool` | `true` | no |
+| <a name="input_management_github_role_arn"></a> [management\_github\_role\_arn](#input\_management\_github\_role\_arn) | The ARN of the GitHub role in the management account; ignored if `create_tf_role` is set to `false` | `string` | `null` | no |
 | <a name="input_org"></a> [org](#input\_org) | Organisation this projects belongs to | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | The project name of the platform to bootstrap | `string` | n/a | yes |
 | <a name="input_realm"></a> [realm](#input\_realm) | Realm the AWS account belongs to (typically `nonprod` or `prod`) | `string` | n/a | yes |
@@ -64,6 +65,13 @@ module "module_bootstrap" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.2` (2026-11-23)
+
+- :twisted_rightwards_arrows:**[PR #195](https://github.com/fabricetriboix/eurus-aws/pull/195)** - fix(bootstrap): Deduplicate IAM roles for OpenTofu
+- fix(bootstrap): Fix a few issues in the `bootstrap` module
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#195 -->
 
 ## `v1.1.1` (2026-11-22)
 

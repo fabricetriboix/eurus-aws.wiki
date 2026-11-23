@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "bootstrap_all" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-all-v1.2.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-all-v1.2.2"
 
   # See inputs below for additional required parameters
 }
@@ -43,6 +43,8 @@ No modules.
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
 | <a name="input_accounts"></a> [accounts](#input\_accounts) | A map of AWS accounts to bootstrap | <pre>map(object({<br/>    id    = string<br/>    type  = string<br/>    realm = string<br/>  }))</pre> | n/a | yes |
+| <a name="input_org"></a> [org](#input\_org) | The organisation name | `string` | n/a | yes |
+| <a name="input_project"></a> [project](#input\_project) | The project name | `string` | n/a | yes |
 | <a name="input_regions"></a> [regions](#input\_regions) | List of regions (the first one is the primary region) | `list(string)` | n/a | yes |
 
 ## Outputs
@@ -52,6 +54,13 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.2` (2026-11-23)
+
+- :twisted_rightwards_arrows:**[PR #195](https://github.com/fabricetriboix/eurus-aws/pull/195)** - fix(bootstrap): Deduplicate IAM roles for OpenTofu
+- fix(bootstrap): Dedup TF roles
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#195 -->
 
 ## `v1.2.1` (2026-11-22)
 
