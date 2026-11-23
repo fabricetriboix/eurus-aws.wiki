@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "bootstrap_all" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-all-v1.2.2"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=bootstrap-all-v1.2.3"
 
   # See inputs below for additional required parameters
 }
@@ -54,6 +54,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.3` (2026-11-23)
+
+- :twisted_rightwards_arrows:**[PR #196](https://github.com/fabricetriboix/eurus-aws/pull/196)** - fix(bootstrap): Use latest version of the `bootstrap` module
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#196 -->
 
 ## `v1.2.2` (2026-11-23)
 
