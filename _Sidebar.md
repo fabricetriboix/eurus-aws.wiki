@@ -118,11 +118,11 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v210-2026-12-04">v2.1.0 (2026-12-04)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v201-2026-11-16">v2.0.1 (2026-11-16)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v200-2026-11-16">v2.0.0 (2026-11-16)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v110-2026-11-16">v1.1.0 (2026-11-16)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v100-2026-09-11">v1.0.0 (2026-09-11)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v062-2026-09-11">v0.6.2 (2026-09-11)</a></li>
           </ul>
         </li>
       </ul>
@@ -159,21 +159,6 @@
                <li><a href="/fabricetriboix/eurus-aws/wiki/module‒ecs‒cluster#v013-2026-07-10">v0.1.3 (2026-07-10)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/module‒ecs‒cluster#v012-2026-07-10">v0.1.2 (2026-07-10)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/module‒ecs‒cluster#v011-2026-07-10">v0.1.1 (2026-07-10)</a></li>
-          </ul>
-        </li>
-      </ul>
-    </details>
-  </li>
-  <li>
-    <details>
-      <summary><a href="/fabricetriboix/eurus-aws/wiki/module‒networking"><b>module-networking</b></a></summary>
-      <ul>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/module‒networking#usage">Usage</a></li>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/module‒networking#attributes">Attributes</a></li>
-        <li><a href="/fabricetriboix/eurus-aws/wiki/module‒networking#changelog">Changelog</a>
-          <ul>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/module‒networking#v100-2026-11-16">v1.0.0 (2026-11-16)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/module‒networking#v010-2026-11-16">v0.1.0 (2026-11-16)</a></li>
           </ul>
         </li>
       </ul>

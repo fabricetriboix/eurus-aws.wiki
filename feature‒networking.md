@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v2.0.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v2.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -15,26 +15,65 @@ module "feature_networking" {
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
 
-No requirements.
+| Name | Version |
+|------|---------|
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.17.0 |
 
 ## Providers
 
-No providers.
+| Name | Version |
+|------|---------|
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.17.0 |
 
 ## Modules
 
-No modules.
+| Name | Source | Version |
+|------|--------|---------|
+| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/fabricetriboix/terraform-aws-kms.git | v4.2.1-1 |
+| <a name="module_vpc_flow_logs_bucket"></a> [vpc\_flow\_logs\_bucket](#module\_vpc\_flow\_logs\_bucket) | git::https://github.com/fabricetriboix/terraform-aws-s3-bucket.git | v5.15.4-1 |
 
 ## Resources
 
-No resources.
+| Name | Type |
+|------|------|
+| [aws_default_security_group.default](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/default_security_group) | resource |
+| [aws_flow_log.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/flow_log) | resource |
+| [aws_route_table.egress](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table) | resource |
+| [aws_route_table.platform](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table) | resource |
+| [aws_route_table_association.egress](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table_association) | resource |
+| [aws_route_table_association.platform](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table_association) | resource |
+| [aws_subnet.egress](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/subnet) | resource |
+| [aws_subnet.platform](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/subnet) | resource |
+| [aws_vpc.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc) | resource |
+| [aws_vpc_dhcp_options.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc_dhcp_options) | resource |
+| [aws_vpc_dhcp_options_association.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc_dhcp_options_association) | resource |
+| [aws_vpc_ipv4_cidr_block_association.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc_ipv4_cidr_block_association) | resource |
+| [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
+| [aws_iam_policy_document.vpc_flow_logs_bucket](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_flow_logs_cfg"></a> [flow\_logs\_cfg](#input\_flow\_logs\_cfg) | Flow logs configuration | <pre>object({<br/>    enabled        = optional(bool, true)<br/>    retention_days = optional(number, 30)<br/>  })</pre> | n/a | yes |
-| <a name="input_region_cfgs"></a> [region\_cfgs](#input\_region\_cfgs) | List of regional configurations | <pre>list(object({<br/>    cidr                              = string<br/>    secondary_cidrs                   = optional(list(string))<br/>    enable_dhcp_options               = optional(bool, false)<br/>    dhcp_options_domain_name          = optional(string)<br/>    dhcp_options_domain_name_servers  = optional(list(string))<br/>    dhcp_options_ntp_servers          = optional(list(string))<br/>    dhcp_options_netbios_name_servers = optional(list(string))<br/>    dhcp_options_netbios_node_type    = optional(number)<br/>    availability_zones                = list(string)<br/>    egress_subnets                    = optional(list(string))<br/>    platform_subnets                  = list(string)<br/>  }))</pre> | n/a | yes |
+| <a name="input_account_type"></a> [account\_type](#input\_account\_type) | Type of the account | `string` | n/a | yes |
+| <a name="input_cidr"></a> [cidr](#input\_cidr) | CIDR for the VPC | `string` | n/a | yes |
+| <a name="input_dhcp_options_domain_name"></a> [dhcp\_options\_domain\_name](#input\_dhcp\_options\_domain\_name) | Domain name for DHCP options | `string` | `null` | no |
+| <a name="input_dhcp_options_domain_name_servers"></a> [dhcp\_options\_domain\_name\_servers](#input\_dhcp\_options\_domain\_name\_servers) | Domain name servers for DHCP options | `list(string)` | `null` | no |
+| <a name="input_dhcp_options_netbios_name_servers"></a> [dhcp\_options\_netbios\_name\_servers](#input\_dhcp\_options\_netbios\_name\_servers) | NETBIOS name servers for DHCP options | `list(string)` | `null` | no |
+| <a name="input_dhcp_options_netbios_node_type"></a> [dhcp\_options\_netbios\_node\_type](#input\_dhcp\_options\_netbios\_node\_type) | NETBIOS node type for DHCP options | `number` | `null` | no |
+| <a name="input_dhcp_options_ntp_servers"></a> [dhcp\_options\_ntp\_servers](#input\_dhcp\_options\_ntp\_servers) | NTP servers for DHCP options | `list(string)` | `null` | no |
+| <a name="input_egress_subnets"></a> [egress\_subnets](#input\_egress\_subnets) | Egress subnets for the VPC (optional, if set, must be the same length as the `platform_subnets` variable) | `list(string)` | `null` | no |
+| <a name="input_enable_dhcp_options"></a> [enable\_dhcp\_options](#input\_enable\_dhcp\_options) | Enable DHCP options | `bool` | `false` | no |
+| <a name="input_enable_flow_logs"></a> [enable\_flow\_logs](#input\_enable\_flow\_logs) | Enable flow logs | `bool` | `true` | no |
+| <a name="input_env"></a> [env](#input\_env) | Name of the environment this module will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
+| <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
+| <a name="input_flow_logs_retention_days"></a> [flow\_logs\_retention\_days](#input\_flow\_logs\_retention\_days) | How many days to keep flow logs file in S3 | `number` | `30` | no |
+| <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
+| <a name="input_platform_subnets"></a> [platform\_subnets](#input\_platform\_subnets) | Platform subnets for the VPC | `list(string)` | n/a | yes |
+| <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
+| <a name="input_realm"></a> [realm](#input\_realm) | Name of the realm | `string` | n/a | yes |
+| <a name="input_region"></a> [region](#input\_region) | Region where the VPC will be configured | `string` | n/a | yes |
+| <a name="input_secondary_cidrs"></a> [secondary\_cidrs](#input\_secondary\_cidrs) | Secondary CIDRs for the VPC | `list(string)` | `null` | no |
 
 ## Outputs
 
@@ -43,6 +82,19 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.1.0` (2026-12-04)
+
+- :twisted_rightwards_arrows:**[PR #194](https://github.com/fabricetriboix/eurus-aws/pull/194)** - feat(networking): Make the `networking` feature multi-region
+- feat(networking): Refactor `networking` feature
+- feat(networking): Fix a few bugs
+- feat(networking): Fix bugs in `networking` feature
+- feat(networking): Fix permissions for VPC flow logs S3 bucket
+- feat(networking): Change defaults to `null` for lists
+- feat(networking): WIP
+- feat(networking): Fix bugs in `networking` feature
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#194 -->
 
 ## `v2.0.1` (2026-11-16)
 
