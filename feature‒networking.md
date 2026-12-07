@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_networking" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v2.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-networking-v2.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -82,6 +82,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.2.0` (2026-12-07)
+
+- :twisted_rightwards_arrows:**[PR #200](https://github.com/fabricetriboix/eurus-aws/pull/200)** - feat(amg): Make the `amg` feature multi-region
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#200 -->
 
 ## `v2.1.0` (2026-12-04)
 

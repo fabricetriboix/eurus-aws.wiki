@@ -29,11 +29,11 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v110-2026-12-07">v1.1.0 (2026-12-07)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v100-2026-09-11">v1.0.0 (2026-09-11)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v044-2026-09-11">v0.4.4 (2026-09-11)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v043-2026-09-09">v0.4.3 (2026-09-09)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v042-2026-09-02">v0.4.2 (2026-09-02)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒amg#v041-2026-09-02">v0.4.1 (2026-09-02)</a></li>
           </ul>
         </li>
       </ul>
@@ -118,11 +118,11 @@
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#attributes">Attributes</a></li>
         <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#changelog">Changelog</a>
           <ul>
+               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v220-2026-12-07">v2.2.0 (2026-12-07)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v210-2026-12-04">v2.1.0 (2026-12-04)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v201-2026-11-16">v2.0.1 (2026-11-16)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v200-2026-11-16">v2.0.0 (2026-11-16)</a></li>
                <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v110-2026-11-16">v1.1.0 (2026-11-16)</a></li>
-               <li><a href="/fabricetriboix/eurus-aws/wiki/feature‒networking#v100-2026-09-11">v1.0.0 (2026-09-11)</a></li>
           </ul>
         </li>
       </ul>
