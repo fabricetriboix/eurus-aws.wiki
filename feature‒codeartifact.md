@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_codeartifact" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-codeartifact-v1.0.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-codeartifact-v2.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -53,6 +53,7 @@ module "feature_codeartifact" {
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
+| <a name="input_account_type"></a> [account\_type](#input\_account\_type) | Type of the account | `string` | n/a | yes |
 | <a name="input_accounts_with_pull_access"></a> [accounts\_with\_pull\_access](#input\_accounts\_with\_pull\_access) | List of IDs of AWS accounts that should be granted pull access to the approved repository; eg: ["123456789012", "123456789013"] | `list(string)` | `[]` | no |
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this CodeArtifact domain will be configured for (eg: dev, stg, prd) | `string` | n/a | yes |
 | <a name="input_feature_version"></a> [feature\_version](#input\_feature\_version) | Version of the feature | `string` | n/a | yes |
@@ -72,6 +73,13 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.0` (2026-12-08)
+
+- :twisted_rightwards_arrows:**[PR #202](https://github.com/fabricetriboix/eurus-aws/pull/202)** - feat(codeartifact): Make the `codeartifact` feature multi-region
+- feat(codeartifact): Fix bugs in TG code<br><br>breaking change: This deployment is now multi-region
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#202 -->
 
 ## `v1.0.0` (2026-09-11)
 
