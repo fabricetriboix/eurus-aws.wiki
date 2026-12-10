@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_ecr" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v2.0.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-ecr-v2.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -18,12 +18,14 @@ module "feature_ecr" {
 | Name | Version |
 |------|---------|
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.17.0 |
+| <a name="requirement_awscc"></a> [awscc](#requirement\_awscc) | >= 1.111.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.17.0 |
+| <a name="provider_awscc"></a> [awscc](#provider\_awscc) | >= 1.111.0 |
 
 ## Modules
 
@@ -38,11 +40,11 @@ module "feature_ecr" {
 |------|------|
 | [aws_ecr_account_setting.blob_mounting](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ecr_account_setting) | resource |
 | [aws_ecr_registry_policy.ecr_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ecr_registry_policy) | resource |
-| [aws_ecr_replication_configuration.replication](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ecr_replication_configuration) | resource |
 | [aws_ecr_repository_creation_template.template](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ecr_repository_creation_template) | resource |
 | [aws_iam_policy.policy_for_template](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy) | resource |
 | [aws_iam_role.role_for_template](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role) | resource |
 | [aws_iam_role_policy_attachment.policy_for_template](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role_policy_attachment) | resource |
+| [awscc_ecr_replication_configuration.replication](https://registry.terraform.io/providers/hashicorp/awscc/latest/docs/resources/ecr_replication_configuration) | resource |
 | [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
 | [aws_ecr_lifecycle_policy_document.retention](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/ecr_lifecycle_policy_document) | data source |
 | [aws_iam_policy_document.assume_role_policy_for_template](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
@@ -75,6 +77,12 @@ module "feature_ecr" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.1` (2026-12-10)
+
+- :twisted_rightwards_arrows:**[PR #205](https://github.com/fabricetriboix/eurus-aws/pull/205)** - fix(ecr): Ensure ECR replication includes deletion
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#205 -->
 
 ## `v2.0.0` (2026-12-10)
 

@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_codeartifact" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-codeartifact-v2.0.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-codeartifact-v2.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -18,14 +18,14 @@ module "feature_codeartifact" {
 | Name | Version |
 |------|---------|
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.17.0 |
-| <a name="requirement_awscc"></a> [awscc](#requirement\_awscc) | >= 1.97.0 |
+| <a name="requirement_awscc"></a> [awscc](#requirement\_awscc) | >= 1.111.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.17.0 |
-| <a name="provider_awscc"></a> [awscc](#provider\_awscc) | >= 1.97.0 |
+| <a name="provider_awscc"></a> [awscc](#provider\_awscc) | >= 1.111.0 |
 
 ## Modules
 
@@ -73,6 +73,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.1` (2026-12-10)
+
+- :twisted_rightwards_arrows:**[PR #205](https://github.com/fabricetriboix/eurus-aws/pull/205)** - fix(ecr): Ensure ECR replication includes deletion
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#205 -->
 
 ## `v2.0.0` (2026-12-08)
 
