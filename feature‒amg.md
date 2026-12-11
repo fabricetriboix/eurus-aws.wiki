@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_amg" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amg-v1.1.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amg-v1.1.1"
 
   # See inputs below for additional required parameters
 }
@@ -77,6 +77,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.1` (2026-12-11)
+
+- :twisted_rightwards_arrows:**[PR #207](https://github.com/fabricetriboix/eurus-aws/pull/207)** - fix(amg): Upgrade Grafana from 12.4 to 13.2
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#207 -->
 
 ## `v1.1.0` (2026-12-07)
 
