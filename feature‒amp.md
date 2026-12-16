@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_amp" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v1.0.0"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amp-v2.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -49,6 +49,7 @@ module "feature_amp" {
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
+| <a name="input_account_type"></a> [account\_type](#input\_account\_type) | Type of the account | `string` | n/a | yes |
 | <a name="input_common_account_env"></a> [common\_account\_env](#input\_common\_account\_env) | Environment of the common account associated with this account | `string` | n/a | yes |
 | <a name="input_common_account_id"></a> [common\_account\_id](#input\_common\_account\_id) | ID of the common account associated with this account | `string` | n/a | yes |
 | <a name="input_env"></a> [env](#input\_env) | Name of the environment this Amazon Managed Prometheus workspace will be deployed to (eg: dev, stg, prd) | `string` | n/a | yes |
@@ -56,6 +57,7 @@ module "feature_amp" {
 | <a name="input_logs_retention_days"></a> [logs\_retention\_days](#input\_logs\_retention\_days) | Number of days to retain Amazon Managed Prometheus logs | `number` | `30` | no |
 | <a name="input_org"></a> [org](#input\_org) | Name of the organization | `string` | n/a | yes |
 | <a name="input_project"></a> [project](#input\_project) | Name of the project | `string` | n/a | yes |
+| <a name="input_realm"></a> [realm](#input\_realm) | Name of the realm | `string` | n/a | yes |
 | <a name="input_region"></a> [region](#input\_region) | Region where the Amazon Managed Prometheus workspace will be deployed | `string` | n/a | yes |
 
 ## Outputs
@@ -65,6 +67,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v2.0.0` (2026-12-16)
+
+- :twisted_rightwards_arrows:**[PR #210](https://github.com/fabricetriboix/eurus-aws/pull/210)** - feat(amp)!: Make the `amp` feature multi-region
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#210 -->
 
 ## `v1.0.0` (2026-09-11)
 
