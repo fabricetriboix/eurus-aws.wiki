@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "feature_amg" {
-  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amg-v1.1.1"
+  source = "git::https://github.com/fabricetriboix/eurus-aws.git?ref=feature-amg-v1.1.2"
 
   # See inputs below for additional required parameters
 }
@@ -77,6 +77,12 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.2` (2026-12-16)
+
+- :twisted_rightwards_arrows:**[PR #211](https://github.com/fabricetriboix/eurus-aws/pull/211)** - fix(amg): Fix AMP role name
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:fabricetriboix/eurus-aws#211 -->
 
 ## `v1.1.1` (2026-12-11)
 
